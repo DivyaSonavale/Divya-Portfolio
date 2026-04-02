@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Divya Sonavale</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  background-color: rgb(2, 2, 36);
+  color:white;
+  font-family:"Poppins", sans-serif;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  height:80px;
+  background-color: rgb(28, 28, 95);
+  position:sticky;
+  top:0;
+}
+
+nav ul{
+  display:flex;
+}
+
+nav ul li{
+  list-style:none;
+  margin:0 20px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:white;
+}
+
+nav ul li a:hover{
+  color: rgb(151, 151, 216);
+}
+
+/* HOME */
+.firstSection{
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  margin:120px 0;
+}
+ 
+.left{
+  font-size: 1.8rem;   /* increase size */
+  font-weight: 700;    /* bold */
+}
+
+.firstSection > div{width:30%;}
+
+.leftSection{font-size:2.8rem;}
+
+.rightSection img{width:80%;}
+
+.purple{color:rgb(197,159,233);}
+.text-gray{color:gray;}
+
+#element{color:rgb(197,159,233);}
+
+/* LINE */
+hr{
+  border:none;
+  height:1px;
+  width:70%;
+  background:#9c97f1;
+  margin:40px auto;
+}
+
+/* SECTION */
+.secondSection{
+  max-width:80vw;
+  margin:auto;
+  padding:40px 0;
+}
+#projects { 
+    margin-top:40px; 
+}
+
+.secondSection h1{
+  font-size:1.9rem;
+}
+
+/* TIMELINE (FIXED) */
+.box{
+  width: 80vw;
+  margin: 100px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start; /* important */
+}
+
+
+
+
+.vertical{
+  height: 70px;
+  width: 1px;
+  background-color: white;
+}
+
+.image-top{
+  width: 23px;
+  position: relative;
+  top: -32px;
+  left: -9px;
+}
+
+.vertical-title{
+  margin-top: 20px;
+  width: 200px;
+}
+
+.vertical-desc{
+  margin-top: 10px;
+  color: gray;
+  width: 200px;
+  font-size: 11px;
+}
+
+/* TEXT */
+.section-text{
+  margin-top:20px;
+  line-height:1.8;
+  color:gray;
+}
+
+/* PROJECT TITLE STYLE */
+.project-title{
+  font-weight:700;
+  color:#c59fe9;
+  background:rgba(197,159,233,0.15);
+  padding:5px 10px;
+  border-radius:6px;
+  display:inline-block;
+  margin-bottom:6px;
+}
+
+#education{
+  padding: 60px 0;
+}
+
+#education h1{
+  font-size: 2.5rem;
+}
+
+#education .vertical-title{
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+#education .vertical-desc{
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+  <div class="left">Divya's Portfolio</div>
+  <div class="right">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="firstSection">
+  <div class="leftSection">
+    Hi, My name is <span class="purple">Divya</span>
+    <div>and I am a Passionate</div>
+    <span id="element"></span>
+  </div>
+
+  <div class="rightSection">
+    <img src="p.png" alt="">
+  </div>
+</section>
+
+<hr>
+
+<!-- ABOUT -->
+<section id="about" class="secondSection">
+  <span class="text-gray">Get to know me</span>
+  <h1>About Me</h1>
+  <p class="section-text">
+    I am a passionate Data Analyst with skills in Python, SQL, Excel, and Power BI.
+    I enjoy transforming raw data into meaningful insights and solving real-world problems through analytical thinking.
+    I am a quick learner, continuously improving my technical and problem-solving abilities.
+  </p>
+</section>
+
+<hr>
+
+<!-- EDUCATION -->
+<section id="education" class="secondSection">
+  <span class="text-gray">My academic background</span>
+  <h1>Education</h1>
+
+  <div class="box">
+
+    <div class="vertical">
+      <div class="vertical-title">B.Tech (ENTC)</div>
+      <div class="vertical-desc">
+        Vishwakarma Institute of Technology (2021-2025)<br>
+        CGPA: 7.9
+      </div>
+    </div>
+
+    <div class="vertical">
+      <div class="vertical-title">HSC</div>
+      <div class="vertical-desc">
+        Vidyamandir Jr. College (2021)<br>
+        Percentage: 94%
+      </div>
+    </div>
+
+    <div class="vertical">
+      <div class="vertical-title">SSC</div>
+      <div class="vertical-desc">
+        Islampur Highschool, Islampur (2019)<br>
+        Percentage: 90%
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr>
+
+<!-- PROJECTS -->
+<section id="projects" class="secondSection">
+  <span class="text-gray">My work</span>
+  <h1>Projects</h1>
+
+  <p class="section-text">
+    <span class="project-title">Web Page (By Creator Research Private Ltd)</span><br>
+    Built a responsive web page using HTML, CSS, and JavaScript.<br>
+    Enhanced user experience with dynamic features and UI design.<br>
+    Customized Joomla extensions for improved functionality.
+  </p>
+
+  <p class="section-text">
+    <span class="project-title">Website User Behaviour Analytics</span><br>
+    Analyzed user data using Python & Excel to identify behavior patterns.<br>
+    Built Power BI dashboards for traffic trends and user journeys.<br>
+    Generated insights to improve engagement and reduce bounce rate.
+  </p>
+</section>
+
+<hr>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="secondSection">
+  <span class="text-gray">What I have done so far</span>
+  <h1>Work Experience</h1>
+
+  <div class="box">
+    <div class="vertical">
+      <img class="image-top" src="ibm.png">
+      <div class="vertical-title">
+        IBM SkillBoard (June 2024 - August 2024)<br>
+        Data Analysis Intern
+      </div>
+      <div class="vertical-desc">
+        Performed data cleaning, analysis, and visualization using Python & SQL.<br>
+        Generated insights from large datasets.<br>
+        Optimized SQL queries.
+      </div>
+    </div>
+
+    <div class="vertical">
+      <img class="image-top" src="hv.png">
+      <div class="vertical-title">
+        Hackveda (Jan 2025 - June 2025)<br>
+        Data Analysis Intern
+      </div>
+      <div class="vertical-desc">
+        Cleaned and transformed data using Excel & Python.<br>
+        Created visualizations.<br>
+        Extracted insights from datasets.
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- CONTACT -->
+<section id="contact" class="secondSection">
+  <span class="text-gray">Get in touch</span>
+  <h1>Contact</h1>
+  <p class="section-text">📞 9579941814</p>
+  <p class="section-text">📧 divyasonavale6@gmail.com</p>
+  <p class="section-text">
+    🔗 <a href="https://www.linkedin.com/in/divya-sonavale" target="_blank" style="color:#c59fe9;">
+      LinkedIn Profile
+    </a>
+  </p>
+</section>
+
+</main>
+
+<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+<script>
+var typed = new Typed("#element", {
+  strings: ["Data Analyst", "Power BI Developer", "Software Developer"],
+  typeSpeed: 50,
+  backSpeed: 30,
+  loop:true
+});
+</script>
+
+</body>
+</html>
